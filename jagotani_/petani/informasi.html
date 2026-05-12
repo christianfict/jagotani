@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pusat Informasi JagoTani - Pengumuman dan berita resmi dari penyuluh pertanian">
+    <title>JagoTani - Informasi</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/petani.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="icon" type="image/png" href="../assets/img/logo-jagotani.png">
+</head>
+<body class="petani-page">
+
+    <!-- Header -->
+    <div id="header-placeholder"></div>
+
+    <div class="app-layout">
+        <!-- Sidebar -->
+        <div id="sidebar-placeholder"></div>
+
+        <main class="main-content">
+            <!-- Section Header -->
+            <header class="section-header">
+                <h1>Pusat Informasi</h1>
+                <p>Update berita terbaru dan pengumuman dari penyuluh pertanian.</p>
+            </header>
+
+            <!-- Jadwal Penyuluhan Button -->
+            <div id="infoJadwalBtn"></div>
+
+            <!-- Kategori Filter Chips -->
+            <div class="info-filters" id="infoFilters"></div>
+
+            <!-- Info Cards List -->
+            <section id="infoList" aria-label="Daftar informasi"></section>
+        </main>
+    </div>
+
+    <!-- BottomNav -->
+    <div id="bottomnav-placeholder"></div>
+    <div id="profile-modal-placeholder"></div>
+
+    <!-- JS -->
+    <script src="../database/currentSession.js"></script>
+    <script src="../database/farmerAccounts.js"></script>
+    <script src="../database/penyuluhAccounts.js"></script>
+    <script src="../database/informasiPosts.js"></script>
+    <script src="../database/readStatus.js"></script>
+    <script src="../database/notificationsPetani.js"></script>
+    <script src="../database/notificationsAdmin.js"></script>
+
+    <script src="../assets/js/storage-app.js"></script>
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/modal.js"></script>
+    <script src="../assets/js/notifications.js"></script>
+    <script src="../assets/js/petani.js"></script>
+</body>
+</html>

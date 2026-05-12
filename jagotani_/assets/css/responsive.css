@@ -1,0 +1,65 @@
+/* ============================== */
+/* RESPONSIVE.CSS - JagoTani       */
+/* ============================== */
+
+/* ---- Tablet (<=1024px) ---- */
+@media (max-width: 1024px) {
+    .app-sidebar { width: 200px; }
+    .app-layout { padding-left: 200px; }
+    .edu-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* ---- Mobile (<=768px) ---- */
+@media (max-width: 768px) {
+    /* Hide sidebar, show bottom nav */
+    .app-sidebar { display: none; }
+    .app-bottomnav { display: flex; }
+    .app-layout { padding-left: 0; }
+    .main-content {
+        padding: var(--space-md) var(--space-md) 80px;
+        max-width: 100%;
+    }
+
+    /* Header adjustments */
+    .app-header { padding: 0 var(--space-md); }
+    .app-header__search { margin: 0 var(--space-sm); }
+
+    /* Edu grid single column */
+    .edu-grid { grid-template-columns: 1fr; }
+
+    /* Info card stack vertically */
+    .info-card { flex-direction: column; }
+    .info-card__image {
+        width: 100%;
+        height: 160px;
+        min-height: auto;
+    }
+
+    /* Auth pages */
+    .auth-card { padding: var(--space-xl) var(--space-lg); }
+    .auth-card--wide { max-width: 100%; }
+    .otp-input-group input { width: 42px; height: 48px; }
+
+    /* Profile modal */
+    .profile-modal { max-width: 320px; margin: var(--space-md); }
+
+    /* Thread modal */
+    .thread-modal { max-width: 100%; margin: var(--space-sm); max-height: 90vh; }
+
+    /* Edu detail modal */
+    .edu-detail-modal { max-width: 100%; margin: var(--space-sm); }
+
+    /* Info detail modal */
+    .info-detail-modal { max-width: 100%; margin: var(--space-sm); }
+}
+
+/* ---- Small Mobile (<=480px) ---- */
+@media (max-width: 480px) {
+    .section-header h1 { font-size: var(--font-size-xl); }
+    .composer__tabs { gap: 4px; }
+    .composer__tab { padding: 5px 12px; font-size: 12px; }
+    .post-card { padding: var(--space-md); }
+    .pengaduan-form { padding: var(--space-md); }
+    .filter-chips { gap: 6px; }
+    .filter-chip { padding: 5px 12px; font-size: 12px; }
+}

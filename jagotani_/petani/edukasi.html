@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Edukasi Pertanian JagoTani - Materi pembelajaran dari penyuluh">
+    <title>JagoTani - Edukasi Pertanian</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/petani.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="icon" type="image/png" href="../assets/img/logo-jagotani.png">
+</head>
+<body class="petani-page">
+
+    <!-- Header -->
+    <div id="header-placeholder"></div>
+
+    <div class="app-layout">
+        <!-- Sidebar -->
+        <div id="sidebar-placeholder"></div>
+
+        <main class="main-content">
+            <!-- Section Header -->
+            <header class="section-header">
+                <h1>Edukasi Pertanian</h1>
+                <p>Tingkatkan ilmu pertanian Anda dengan artikel dan panduan terbaru.</p>
+            </header>
+
+            <!-- Search -->
+            <div class="search-bar">
+                <span class="search-bar__icon"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+                <input type="text" id="eduSearch" placeholder="Cari materi edukasi...">
+            </div>
+
+            <!-- Filter Chips -->
+            <nav class="filter-chips" id="eduFilters" aria-label="Filter kategori"></nav>
+
+            <!-- Edukasi Grid -->
+            <section class="edu-grid" id="eduGrid" aria-label="Daftar materi edukasi"></section>
+        </main>
+    </div>
+
+    <!-- BottomNav -->
+    <div id="bottomnav-placeholder"></div>
+    <div id="profile-modal-placeholder"></div>
+
+    <!-- JS -->
+    <script src="../database/currentSession.js"></script>
+    <script src="../database/farmerAccounts.js"></script>
+    <script src="../database/penyuluhAccounts.js"></script>
+    <script src="../database/edukasiPosts.js"></script>
+    <script src="../database/readStatus.js"></script>
+    <script src="../database/notificationsPetani.js"></script>
+    <script src="../database/notificationsAdmin.js"></script>
+
+    <script src="../assets/js/storage-app.js"></script>
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/modal.js"></script>
+    <script src="../assets/js/notifications.js"></script>
+    <script src="../assets/js/petani.js"></script>
+</body>
+</html>

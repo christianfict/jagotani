@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pusat Pengaduan JagoTani - Sampaikan masalah pertanian ke penyuluh">
+    <title>JagoTani - Pengaduan</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/petani.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="icon" type="image/png" href="../assets/img/logo-jagotani.png">
+</head>
+<body class="petani-page">
+
+    <!-- Header -->
+    <div id="header-placeholder"></div>
+
+    <div class="app-layout">
+        <!-- Sidebar -->
+        <div id="sidebar-placeholder"></div>
+
+        <main class="main-content">
+            <!-- Section Header -->
+            <header class="section-header">
+                <h1>Pusat Pengaduan</h1>
+                <p>Sampaikan keluhan atau masalah teknis di lapangan kepada penyuluh.</p>
+            </header>
+
+            <!-- Form Buat Pengaduan -->
+            <section class="pengaduan-form" aria-label="Form pengaduan baru">
+                <h2>Buat Pengaduan</h2>
+                <p>Sampaikan masalah Anda langsung ke penyuluh. Anda bisa mengirim pesan lanjutan di dalam tiket setelah laporan ini dibuat.</p>
+                <form id="pengaduanForm" novalidate>
+                    <div class="form-group">
+                        <label for="aduKategori">Kategori Masalah</label>
+                        <select id="aduKategori" required>
+                            <option value="">-- Pilih Kategori --</option>
+                            <option value="Hama">Hama & Penyakit</option>
+                            <option value="Pupuk">Pupuk & Nutrisi</option>
+                            <option value="Saluran Air">Saluran Air & Irigasi</option>
+                            <option value="Benih">Benih & Bibit</option>
+                            <option value="Cuaca">Dampak Cuaca</option>
+                            <option value="Lainnya">Lainnya</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="aduJudul">Judul Pengaduan</label>
+                        <input type="text" id="aduJudul" placeholder="Contoh: Tanaman padi terserang wereng" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="aduDeskripsi">Deskripsi Masalah</label>
+                        <textarea id="aduDeskripsi" placeholder="Jelaskan masalah Anda secara detail..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Kirim Pengaduan</button>
+                </form>
+            </section>
+
+            <!-- Laporan Aktif -->
+            <div class="section-divider">
+                <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                <h2>Laporan Aktif Anda</h2>
+            </div>
+            <section id="pengaduanActiveList" aria-label="Pengaduan aktif"></section>
+
+            <!-- Riwayat Selesai -->
+            <div class="section-divider">
+                <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                <h2>Riwayat Selesai</h2>
+            </div>
+            <section id="pengaduanHistoryList" aria-label="Riwayat pengaduan selesai"></section>
+        </main>
+    </div>
+
+    <!-- BottomNav -->
+    <div id="bottomnav-placeholder"></div>
+    <div id="profile-modal-placeholder"></div>
+
+    <!-- JS -->
+    <script src="../database/currentSession.js"></script>
+    <script src="../database/farmerAccounts.js"></script>
+    <script src="../database/penyuluhAccounts.js"></script>
+    <script src="../database/pengaduanList.js"></script>
+    <script src="../database/notificationsPetani.js"></script>
+    <script src="../database/notificationsAdmin.js"></script>
+    <script src="../database/readStatus.js"></script>
+
+    <script src="../assets/js/storage-app.js"></script>
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/modal.js"></script>
+    <script src="../assets/js/notifications.js"></script>
+    <script src="../assets/js/petani.js"></script>
+</body>
+</html>

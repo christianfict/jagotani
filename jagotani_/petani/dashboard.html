@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dashboard Petani JagoTani - Feed Komunitas Pertanian">
+    <title>JagoTani - Dashboard Petani</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/petani.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="icon" type="image/png" href="../assets/img/logo-jagotani.png">
+</head>
+<body class="petani-page">
+
+    <!-- Header Component -->
+    <div id="header-placeholder"></div>
+
+    <div class="app-layout">
+        <!-- Sidebar Component (Desktop) -->
+        <div id="sidebar-placeholder"></div>
+
+        <main class="main-content">
+            <!-- Composer -->
+            <section id="composerContainer" aria-label="Buat postingan baru"></section>
+
+            <!-- Feed Utas -->
+            <section id="feedContainer" aria-label="Feed komunitas"></section>
+        </main>
+    </div>
+
+    <!-- BottomNav Component (Mobile) -->
+    <div id="bottomnav-placeholder"></div>
+
+    <!-- Profile Modal Component -->
+    <div id="profile-modal-placeholder"></div>
+
+    <!-- JS - Database -->
+    <script src="../database/currentSession.js"></script>
+    <script src="../database/farmerAccounts.js"></script>
+    <script src="../database/penyuluhAccounts.js"></script>
+    <script src="../database/registeredFarmIDs.js"></script>
+    <script src="../database/utasPosts.js"></script>
+    <script src="../database/utasComments.js"></script>
+    <script src="../database/likesData.js"></script>
+    <script src="../database/notificationsPetani.js"></script>
+    <script src="../database/notificationsAdmin.js"></script>
+    <script src="../database/mediaStorage.js"></script>
+    <script src="../database/readStatus.js"></script>
+
+    <!-- JS - Core -->
+    <script src="../assets/js/storage-app.js"></script>
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/feed.js"></script>
+    <script src="../assets/js/modal.js"></script>
+    <script src="../assets/js/notifications.js"></script>
+    <script src="../assets/js/petani.js"></script>
+</body>
+</html>

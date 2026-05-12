@@ -1,0 +1,15 @@
+/* ============================== */
+/* PENYULUH.CSS - JagoTani         */
+/* ============================== */
+/* Styling khusus portal penyuluh (admin): */
+/* - Command center dashboard (kartu statistik, grafik) */
+/* - Master petani (tabel, search, form ID Tani) */
+/* - Manajemen edukasi (list, form, preview) */
+/* - Manajemen informasi (list, form, preview) */
+/* - Jadwal penyuluhan (form, list, attendance tracker) */
+/* - Laporan pengaduan (status badges, chat thread) */
+/* - Moderasi forum (list utas, action buttons) */
+/* - Broadcast notifikasi */
+/* - Notifikasi admin (list + badge merah) */
+/* Digunakan oleh: portal-penyuluh/* */
+/* Dependensi: base.css, layout.css, components.css */
